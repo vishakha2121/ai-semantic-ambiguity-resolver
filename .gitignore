@@ -48924,33 +48924,3 @@ frontend/dist/
 !.vscode/extensions.json
 .idea/
 *.swp
-*.swo
-*.sublime-project
-*.sublime-workspace
-
-# ==========================================
-# OS FILES
-# ==========================================
-.DS_Store
-Thumbs.db
-Desktop.ini
-
-# ==========================================
-# LOGS & TEMP
-# ==========================================
-*.log
-logs/
-tmp/
-temp/
-# ==========================================
-# ENVIRONMENT & SECRETS (Sabse Important)
-# ==========================================
-.env
-*.env
-backend/.env
-frontend/.env
-!.env.example
-*.pem
-*.key
-nd/.env
-frontend/.env
